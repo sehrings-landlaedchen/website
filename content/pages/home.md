@@ -18,7 +18,7 @@ newsBody: >-
 
   \
 
-  **Schon gewusst?  Das sind unsere Öffnungszeiten vor Weihnachten, zwischen den Jahren & im neuen Jahr:**
+  ***Schon gewusst?  Das sind unsere Öffnungszeiten vor Weihnachten, zwischen den Jahren & im neuen Jahr:***
 
 
   Dienstag, 22.12.2026:          08:00 bis 13:00 Uhr und 16:30 bis 18:00Uhr 
