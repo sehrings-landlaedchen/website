@@ -8,11 +8,54 @@ slug: ""
 title: ""
 subtitle: ""
 featuredImage: /img/img-20210326-wa0014.jpg
-newsBody: |-
+newsBody: >-
   **Herzlich Willkommen ♥️**
 
+
   *Ihr Sehring’s Landlädchen Team
-  Höllgartenstraße 31 – 63303 Dreieich-Götzenhain   Sehring’s Regiomat 24/7*
+
+  Höllgartenstraße 31 – 63303 Dreieich-Götzenhain   Sehring’s Regiomat 24/7*\
+
+  \
+
+  Schon gewusst?  Das sind unsere Öffnungszeiten vor Weihnachten, zwischen den Jahren & im neuen Jahr:
+
+
+  Dienstag, 22.12.2026:          08:00 bis 13:00 Uhr und 16:30 bis 18:00Uhr 
+
+  Mittwoch, 23.12.2026:         08:00 bis 13:00 Uhr und 15:30 bis 18:00 Uhr\
+
+  Donnerstag, 24.12.2026:      geschlossen
+
+                                              \
+
+  Dienstag, 29.12.2026:          08:00 bis 13:00 Uhr und 17:00 bis 18:00 Uhr\
+
+  Mittwoch, 30.12.2026:          08:00 bis 13:00 Uhr\
+
+  Donnerstag, 31.12.2026:      geschlossen
+
+
+   
+
+
+  ***Von Samstag, 02.01.2027 bis Mittwoch, 13.01.2027 macht unser Landlädchen-Team eine Verschnaufpause!***\
+
+  ***Am Donnerstag, 14.01.2027 sind wir wieder in neuer Frische und bester Qualität zurück!***
+
+
+  Unser Sehring’s Regiomat steht Ihnen 24/7 zur Verfügung. 
+
+
+  Wir wünschen Ihnen schöne, erholsame Weihnachtsfeiertage,
+
+  einen guten Rutsch & alles Gute sowie viel Gesundheit für das Jahr 2027.       
+
+
+  Ihr Sehring’s Landlädchen Team – Höllgartenstr. 31 – 63303 Dreieich-Götzenhain – 06103/86875
+
+
+
 
   ![](/img/file_00000000939481f484e34570e5e92e76.png)
 aboutBody: >-
