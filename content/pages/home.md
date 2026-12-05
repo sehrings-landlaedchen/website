@@ -18,7 +18,7 @@ newsBody: >-
 
   \
 
-  Schon gewusst?  Das sind unsere Öffnungszeiten vor Weihnachten, zwischen den Jahren & im neuen Jahr:
+  **Schon gewusst?  Das sind unsere Öffnungszeiten vor Weihnachten, zwischen den Jahren & im neuen Jahr:**
 
 
   Dienstag, 22.12.2026:          08:00 bis 13:00 Uhr und 16:30 bis 18:00Uhr 
@@ -33,11 +33,9 @@ newsBody: >-
 
   Mittwoch, 30.12.2026:          08:00 bis 13:00 Uhr\
 
-  Donnerstag, 31.12.2026:      geschlossen
+  Donnerstag, 31.12.2026:      geschlossen\
 
-
-   
-
+  \
 
   ***Von Samstag, 02.01.2027 bis Mittwoch, 13.01.2027 macht unser Landlädchen-Team eine Verschnaufpause!***\
 
