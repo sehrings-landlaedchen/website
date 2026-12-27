@@ -672,11 +672,6 @@ export type MarkdownRemarkFrontmatter = {
   hidePage?: Maybe<Scalars['Boolean']>;
   featuredImage?: Maybe<Scalars['String']>;
   subtitle?: Maybe<Scalars['String']>;
-  hideProductList?: Maybe<Scalars['Boolean']>;
-  meta?: Maybe<MarkdownRemarkFrontmatterMeta>;
-  description?: Maybe<Scalars['String']>;
-  price?: Maybe<Scalars['Float']>;
-  categories?: Maybe<Array<Maybe<MarkdownRemarkFrontmatterCategories>>>;
   section1?: Maybe<Scalars['String']>;
   section2?: Maybe<Scalars['String']>;
   video?: Maybe<Scalars['String']>;
@@ -684,13 +679,14 @@ export type MarkdownRemarkFrontmatter = {
   videoTitle?: Maybe<Scalars['String']>;
   accordion?: Maybe<Array<Maybe<MarkdownRemarkFrontmatterAccordion>>>;
   gallery?: Maybe<Array<Maybe<MarkdownRemarkFrontmatterGallery>>>;
-  gallery2?: Maybe<Array<Maybe<MarkdownRemarkFrontmatterGallery2>>>;
-  brands?: Maybe<Array<Maybe<MarkdownRemarkFrontmatterBrands>>>;
-  testimonials?: Maybe<Array<Maybe<MarkdownRemarkFrontmatterTestimonials>>>;
+  meta?: Maybe<MarkdownRemarkFrontmatterMeta>;
   address?: Maybe<Scalars['String']>;
   phone?: Maybe<Scalars['String']>;
   email?: Maybe<Scalars['String']>;
   locations?: Maybe<Array<Maybe<MarkdownRemarkFrontmatterLocations>>>;
+  description?: Maybe<Scalars['String']>;
+  price?: Maybe<Scalars['Float']>;
+  categories?: Maybe<Array<Maybe<MarkdownRemarkFrontmatterCategories>>>;
   linkText?: Maybe<Scalars['String']>;
   newsBody?: Maybe<Scalars['String']>;
   aboutBody?: Maybe<Scalars['String']>;
@@ -702,19 +698,12 @@ export type MarkdownRemarkFrontmatter = {
   contentTwoLinkText?: Maybe<Scalars['String']>;
   contentTwoImage?: Maybe<Scalars['String']>;
   testimonialText?: Maybe<Scalars['String']>;
+  testimonials?: Maybe<Array<Maybe<MarkdownRemarkFrontmatterTestimonials>>>;
   brandText?: Maybe<Scalars['String']>;
+  brands?: Maybe<Array<Maybe<MarkdownRemarkFrontmatterBrands>>>;
   link?: Maybe<Scalars['String']>;
-};
-
-export type MarkdownRemarkFrontmatterMeta = {
-  noindex?: Maybe<Scalars['Boolean']>;
-  description?: Maybe<Scalars['String']>;
-  title?: Maybe<Scalars['String']>;
-  canonicalLink?: Maybe<Scalars['String']>;
-};
-
-export type MarkdownRemarkFrontmatterCategories = {
-  category?: Maybe<Scalars['String']>;
+  gallery2?: Maybe<Array<Maybe<MarkdownRemarkFrontmatterGallery2>>>;
+  hideProductList?: Maybe<Scalars['Boolean']>;
 };
 
 export type MarkdownRemarkFrontmatterAccordion = {
@@ -728,15 +717,22 @@ export type MarkdownRemarkFrontmatterGallery = {
   title?: Maybe<Scalars['String']>;
 };
 
-export type MarkdownRemarkFrontmatterGallery2 = {
-  alt?: Maybe<Scalars['String']>;
-  image?: Maybe<Scalars['String']>;
+export type MarkdownRemarkFrontmatterMeta = {
+  description?: Maybe<Scalars['String']>;
+  title?: Maybe<Scalars['String']>;
+  noindex?: Maybe<Scalars['Boolean']>;
+  canonicalLink?: Maybe<Scalars['String']>;
+};
+
+export type MarkdownRemarkFrontmatterLocations = {
+  lat?: Maybe<Scalars['String']>;
+  lng?: Maybe<Scalars['String']>;
+  mapLink?: Maybe<Scalars['String']>;
   title?: Maybe<Scalars['String']>;
 };
 
-export type MarkdownRemarkFrontmatterBrands = {
-  title?: Maybe<Scalars['String']>;
-  logo?: Maybe<Scalars['String']>;
+export type MarkdownRemarkFrontmatterCategories = {
+  category?: Maybe<Scalars['String']>;
 };
 
 export type MarkdownRemarkFrontmatterTestimonials = {
@@ -745,10 +741,14 @@ export type MarkdownRemarkFrontmatterTestimonials = {
   text?: Maybe<Scalars['String']>;
 };
 
-export type MarkdownRemarkFrontmatterLocations = {
-  lat?: Maybe<Scalars['String']>;
-  lng?: Maybe<Scalars['String']>;
-  mapLink?: Maybe<Scalars['String']>;
+export type MarkdownRemarkFrontmatterBrands = {
+  title?: Maybe<Scalars['String']>;
+  logo?: Maybe<Scalars['String']>;
+};
+
+export type MarkdownRemarkFrontmatterGallery2 = {
+  alt?: Maybe<Scalars['String']>;
+  image?: Maybe<Scalars['String']>;
   title?: Maybe<Scalars['String']>;
 };
 
@@ -1281,11 +1281,6 @@ export type MarkdownRemarkFrontmatterFilterInput = {
   hidePage?: InputMaybe<BooleanQueryOperatorInput>;
   featuredImage?: InputMaybe<StringQueryOperatorInput>;
   subtitle?: InputMaybe<StringQueryOperatorInput>;
-  hideProductList?: InputMaybe<BooleanQueryOperatorInput>;
-  meta?: InputMaybe<MarkdownRemarkFrontmatterMetaFilterInput>;
-  description?: InputMaybe<StringQueryOperatorInput>;
-  price?: InputMaybe<FloatQueryOperatorInput>;
-  categories?: InputMaybe<MarkdownRemarkFrontmatterCategoriesFilterListInput>;
   section1?: InputMaybe<StringQueryOperatorInput>;
   section2?: InputMaybe<StringQueryOperatorInput>;
   video?: InputMaybe<StringQueryOperatorInput>;
@@ -1293,13 +1288,14 @@ export type MarkdownRemarkFrontmatterFilterInput = {
   videoTitle?: InputMaybe<StringQueryOperatorInput>;
   accordion?: InputMaybe<MarkdownRemarkFrontmatterAccordionFilterListInput>;
   gallery?: InputMaybe<MarkdownRemarkFrontmatterGalleryFilterListInput>;
-  gallery2?: InputMaybe<MarkdownRemarkFrontmatterGallery2FilterListInput>;
-  brands?: InputMaybe<MarkdownRemarkFrontmatterBrandsFilterListInput>;
-  testimonials?: InputMaybe<MarkdownRemarkFrontmatterTestimonialsFilterListInput>;
+  meta?: InputMaybe<MarkdownRemarkFrontmatterMetaFilterInput>;
   address?: InputMaybe<StringQueryOperatorInput>;
   phone?: InputMaybe<StringQueryOperatorInput>;
   email?: InputMaybe<StringQueryOperatorInput>;
   locations?: InputMaybe<MarkdownRemarkFrontmatterLocationsFilterListInput>;
+  description?: InputMaybe<StringQueryOperatorInput>;
+  price?: InputMaybe<FloatQueryOperatorInput>;
+  categories?: InputMaybe<MarkdownRemarkFrontmatterCategoriesFilterListInput>;
   linkText?: InputMaybe<StringQueryOperatorInput>;
   newsBody?: InputMaybe<StringQueryOperatorInput>;
   aboutBody?: InputMaybe<StringQueryOperatorInput>;
@@ -1311,23 +1307,12 @@ export type MarkdownRemarkFrontmatterFilterInput = {
   contentTwoLinkText?: InputMaybe<StringQueryOperatorInput>;
   contentTwoImage?: InputMaybe<StringQueryOperatorInput>;
   testimonialText?: InputMaybe<StringQueryOperatorInput>;
+  testimonials?: InputMaybe<MarkdownRemarkFrontmatterTestimonialsFilterListInput>;
   brandText?: InputMaybe<StringQueryOperatorInput>;
+  brands?: InputMaybe<MarkdownRemarkFrontmatterBrandsFilterListInput>;
   link?: InputMaybe<StringQueryOperatorInput>;
-};
-
-export type MarkdownRemarkFrontmatterMetaFilterInput = {
-  noindex?: InputMaybe<BooleanQueryOperatorInput>;
-  description?: InputMaybe<StringQueryOperatorInput>;
-  title?: InputMaybe<StringQueryOperatorInput>;
-  canonicalLink?: InputMaybe<StringQueryOperatorInput>;
-};
-
-export type MarkdownRemarkFrontmatterCategoriesFilterListInput = {
-  elemMatch?: InputMaybe<MarkdownRemarkFrontmatterCategoriesFilterInput>;
-};
-
-export type MarkdownRemarkFrontmatterCategoriesFilterInput = {
-  category?: InputMaybe<StringQueryOperatorInput>;
+  gallery2?: InputMaybe<MarkdownRemarkFrontmatterGallery2FilterListInput>;
+  hideProductList?: InputMaybe<BooleanQueryOperatorInput>;
 };
 
 export type MarkdownRemarkFrontmatterAccordionFilterListInput = {
@@ -1349,23 +1334,30 @@ export type MarkdownRemarkFrontmatterGalleryFilterInput = {
   title?: InputMaybe<StringQueryOperatorInput>;
 };
 
-export type MarkdownRemarkFrontmatterGallery2FilterListInput = {
-  elemMatch?: InputMaybe<MarkdownRemarkFrontmatterGallery2FilterInput>;
+export type MarkdownRemarkFrontmatterMetaFilterInput = {
+  description?: InputMaybe<StringQueryOperatorInput>;
+  title?: InputMaybe<StringQueryOperatorInput>;
+  noindex?: InputMaybe<BooleanQueryOperatorInput>;
+  canonicalLink?: InputMaybe<StringQueryOperatorInput>;
 };
 
-export type MarkdownRemarkFrontmatterGallery2FilterInput = {
-  alt?: InputMaybe<StringQueryOperatorInput>;
-  image?: InputMaybe<StringQueryOperatorInput>;
+export type MarkdownRemarkFrontmatterLocationsFilterListInput = {
+  elemMatch?: InputMaybe<MarkdownRemarkFrontmatterLocationsFilterInput>;
+};
+
+export type MarkdownRemarkFrontmatterLocationsFilterInput = {
+  lat?: InputMaybe<StringQueryOperatorInput>;
+  lng?: InputMaybe<StringQueryOperatorInput>;
+  mapLink?: InputMaybe<StringQueryOperatorInput>;
   title?: InputMaybe<StringQueryOperatorInput>;
 };
 
-export type MarkdownRemarkFrontmatterBrandsFilterListInput = {
-  elemMatch?: InputMaybe<MarkdownRemarkFrontmatterBrandsFilterInput>;
+export type MarkdownRemarkFrontmatterCategoriesFilterListInput = {
+  elemMatch?: InputMaybe<MarkdownRemarkFrontmatterCategoriesFilterInput>;
 };
 
-export type MarkdownRemarkFrontmatterBrandsFilterInput = {
-  title?: InputMaybe<StringQueryOperatorInput>;
-  logo?: InputMaybe<StringQueryOperatorInput>;
+export type MarkdownRemarkFrontmatterCategoriesFilterInput = {
+  category?: InputMaybe<StringQueryOperatorInput>;
 };
 
 export type MarkdownRemarkFrontmatterTestimonialsFilterListInput = {
@@ -1378,14 +1370,22 @@ export type MarkdownRemarkFrontmatterTestimonialsFilterInput = {
   text?: InputMaybe<StringQueryOperatorInput>;
 };
 
-export type MarkdownRemarkFrontmatterLocationsFilterListInput = {
-  elemMatch?: InputMaybe<MarkdownRemarkFrontmatterLocationsFilterInput>;
+export type MarkdownRemarkFrontmatterBrandsFilterListInput = {
+  elemMatch?: InputMaybe<MarkdownRemarkFrontmatterBrandsFilterInput>;
 };
 
-export type MarkdownRemarkFrontmatterLocationsFilterInput = {
-  lat?: InputMaybe<StringQueryOperatorInput>;
-  lng?: InputMaybe<StringQueryOperatorInput>;
-  mapLink?: InputMaybe<StringQueryOperatorInput>;
+export type MarkdownRemarkFrontmatterBrandsFilterInput = {
+  title?: InputMaybe<StringQueryOperatorInput>;
+  logo?: InputMaybe<StringQueryOperatorInput>;
+};
+
+export type MarkdownRemarkFrontmatterGallery2FilterListInput = {
+  elemMatch?: InputMaybe<MarkdownRemarkFrontmatterGallery2FilterInput>;
+};
+
+export type MarkdownRemarkFrontmatterGallery2FilterInput = {
+  alt?: InputMaybe<StringQueryOperatorInput>;
+  image?: InputMaybe<StringQueryOperatorInput>;
   title?: InputMaybe<StringQueryOperatorInput>;
 };
 
@@ -1658,11 +1658,6 @@ export type MarkdownRemarkFrontmatterFieldSelector = {
   hidePage?: InputMaybe<FieldSelectorEnum>;
   featuredImage?: InputMaybe<FieldSelectorEnum>;
   subtitle?: InputMaybe<FieldSelectorEnum>;
-  hideProductList?: InputMaybe<FieldSelectorEnum>;
-  meta?: InputMaybe<MarkdownRemarkFrontmatterMetaFieldSelector>;
-  description?: InputMaybe<FieldSelectorEnum>;
-  price?: InputMaybe<FieldSelectorEnum>;
-  categories?: InputMaybe<MarkdownRemarkFrontmatterCategoriesFieldSelector>;
   section1?: InputMaybe<FieldSelectorEnum>;
   section2?: InputMaybe<FieldSelectorEnum>;
   video?: InputMaybe<FieldSelectorEnum>;
@@ -1670,13 +1665,14 @@ export type MarkdownRemarkFrontmatterFieldSelector = {
   videoTitle?: InputMaybe<FieldSelectorEnum>;
   accordion?: InputMaybe<MarkdownRemarkFrontmatterAccordionFieldSelector>;
   gallery?: InputMaybe<MarkdownRemarkFrontmatterGalleryFieldSelector>;
-  gallery2?: InputMaybe<MarkdownRemarkFrontmatterGallery2FieldSelector>;
-  brands?: InputMaybe<MarkdownRemarkFrontmatterBrandsFieldSelector>;
-  testimonials?: InputMaybe<MarkdownRemarkFrontmatterTestimonialsFieldSelector>;
+  meta?: InputMaybe<MarkdownRemarkFrontmatterMetaFieldSelector>;
   address?: InputMaybe<FieldSelectorEnum>;
   phone?: InputMaybe<FieldSelectorEnum>;
   email?: InputMaybe<FieldSelectorEnum>;
   locations?: InputMaybe<MarkdownRemarkFrontmatterLocationsFieldSelector>;
+  description?: InputMaybe<FieldSelectorEnum>;
+  price?: InputMaybe<FieldSelectorEnum>;
+  categories?: InputMaybe<MarkdownRemarkFrontmatterCategoriesFieldSelector>;
   linkText?: InputMaybe<FieldSelectorEnum>;
   newsBody?: InputMaybe<FieldSelectorEnum>;
   aboutBody?: InputMaybe<FieldSelectorEnum>;
@@ -1688,19 +1684,12 @@ export type MarkdownRemarkFrontmatterFieldSelector = {
   contentTwoLinkText?: InputMaybe<FieldSelectorEnum>;
   contentTwoImage?: InputMaybe<FieldSelectorEnum>;
   testimonialText?: InputMaybe<FieldSelectorEnum>;
+  testimonials?: InputMaybe<MarkdownRemarkFrontmatterTestimonialsFieldSelector>;
   brandText?: InputMaybe<FieldSelectorEnum>;
+  brands?: InputMaybe<MarkdownRemarkFrontmatterBrandsFieldSelector>;
   link?: InputMaybe<FieldSelectorEnum>;
-};
-
-export type MarkdownRemarkFrontmatterMetaFieldSelector = {
-  noindex?: InputMaybe<FieldSelectorEnum>;
-  description?: InputMaybe<FieldSelectorEnum>;
-  title?: InputMaybe<FieldSelectorEnum>;
-  canonicalLink?: InputMaybe<FieldSelectorEnum>;
-};
-
-export type MarkdownRemarkFrontmatterCategoriesFieldSelector = {
-  category?: InputMaybe<FieldSelectorEnum>;
+  gallery2?: InputMaybe<MarkdownRemarkFrontmatterGallery2FieldSelector>;
+  hideProductList?: InputMaybe<FieldSelectorEnum>;
 };
 
 export type MarkdownRemarkFrontmatterAccordionFieldSelector = {
@@ -1714,15 +1703,22 @@ export type MarkdownRemarkFrontmatterGalleryFieldSelector = {
   title?: InputMaybe<FieldSelectorEnum>;
 };
 
-export type MarkdownRemarkFrontmatterGallery2FieldSelector = {
-  alt?: InputMaybe<FieldSelectorEnum>;
-  image?: InputMaybe<FieldSelectorEnum>;
+export type MarkdownRemarkFrontmatterMetaFieldSelector = {
+  description?: InputMaybe<FieldSelectorEnum>;
+  title?: InputMaybe<FieldSelectorEnum>;
+  noindex?: InputMaybe<FieldSelectorEnum>;
+  canonicalLink?: InputMaybe<FieldSelectorEnum>;
+};
+
+export type MarkdownRemarkFrontmatterLocationsFieldSelector = {
+  lat?: InputMaybe<FieldSelectorEnum>;
+  lng?: InputMaybe<FieldSelectorEnum>;
+  mapLink?: InputMaybe<FieldSelectorEnum>;
   title?: InputMaybe<FieldSelectorEnum>;
 };
 
-export type MarkdownRemarkFrontmatterBrandsFieldSelector = {
-  title?: InputMaybe<FieldSelectorEnum>;
-  logo?: InputMaybe<FieldSelectorEnum>;
+export type MarkdownRemarkFrontmatterCategoriesFieldSelector = {
+  category?: InputMaybe<FieldSelectorEnum>;
 };
 
 export type MarkdownRemarkFrontmatterTestimonialsFieldSelector = {
@@ -1731,10 +1727,14 @@ export type MarkdownRemarkFrontmatterTestimonialsFieldSelector = {
   text?: InputMaybe<FieldSelectorEnum>;
 };
 
-export type MarkdownRemarkFrontmatterLocationsFieldSelector = {
-  lat?: InputMaybe<FieldSelectorEnum>;
-  lng?: InputMaybe<FieldSelectorEnum>;
-  mapLink?: InputMaybe<FieldSelectorEnum>;
+export type MarkdownRemarkFrontmatterBrandsFieldSelector = {
+  title?: InputMaybe<FieldSelectorEnum>;
+  logo?: InputMaybe<FieldSelectorEnum>;
+};
+
+export type MarkdownRemarkFrontmatterGallery2FieldSelector = {
+  alt?: InputMaybe<FieldSelectorEnum>;
+  image?: InputMaybe<FieldSelectorEnum>;
   title?: InputMaybe<FieldSelectorEnum>;
 };
 
@@ -2020,11 +2020,6 @@ export type MarkdownRemarkFrontmatterSortInput = {
   hidePage?: InputMaybe<SortOrderEnum>;
   featuredImage?: InputMaybe<SortOrderEnum>;
   subtitle?: InputMaybe<SortOrderEnum>;
-  hideProductList?: InputMaybe<SortOrderEnum>;
-  meta?: InputMaybe<MarkdownRemarkFrontmatterMetaSortInput>;
-  description?: InputMaybe<SortOrderEnum>;
-  price?: InputMaybe<SortOrderEnum>;
-  categories?: InputMaybe<MarkdownRemarkFrontmatterCategoriesSortInput>;
   section1?: InputMaybe<SortOrderEnum>;
   section2?: InputMaybe<SortOrderEnum>;
   video?: InputMaybe<SortOrderEnum>;
@@ -2032,13 +2027,14 @@ export type MarkdownRemarkFrontmatterSortInput = {
   videoTitle?: InputMaybe<SortOrderEnum>;
   accordion?: InputMaybe<MarkdownRemarkFrontmatterAccordionSortInput>;
   gallery?: InputMaybe<MarkdownRemarkFrontmatterGallerySortInput>;
-  gallery2?: InputMaybe<MarkdownRemarkFrontmatterGallery2SortInput>;
-  brands?: InputMaybe<MarkdownRemarkFrontmatterBrandsSortInput>;
-  testimonials?: InputMaybe<MarkdownRemarkFrontmatterTestimonialsSortInput>;
+  meta?: InputMaybe<MarkdownRemarkFrontmatterMetaSortInput>;
   address?: InputMaybe<SortOrderEnum>;
   phone?: InputMaybe<SortOrderEnum>;
   email?: InputMaybe<SortOrderEnum>;
   locations?: InputMaybe<MarkdownRemarkFrontmatterLocationsSortInput>;
+  description?: InputMaybe<SortOrderEnum>;
+  price?: InputMaybe<SortOrderEnum>;
+  categories?: InputMaybe<MarkdownRemarkFrontmatterCategoriesSortInput>;
   linkText?: InputMaybe<SortOrderEnum>;
   newsBody?: InputMaybe<SortOrderEnum>;
   aboutBody?: InputMaybe<SortOrderEnum>;
@@ -2050,19 +2046,12 @@ export type MarkdownRemarkFrontmatterSortInput = {
   contentTwoLinkText?: InputMaybe<SortOrderEnum>;
   contentTwoImage?: InputMaybe<SortOrderEnum>;
   testimonialText?: InputMaybe<SortOrderEnum>;
+  testimonials?: InputMaybe<MarkdownRemarkFrontmatterTestimonialsSortInput>;
   brandText?: InputMaybe<SortOrderEnum>;
+  brands?: InputMaybe<MarkdownRemarkFrontmatterBrandsSortInput>;
   link?: InputMaybe<SortOrderEnum>;
-};
-
-export type MarkdownRemarkFrontmatterMetaSortInput = {
-  noindex?: InputMaybe<SortOrderEnum>;
-  description?: InputMaybe<SortOrderEnum>;
-  title?: InputMaybe<SortOrderEnum>;
-  canonicalLink?: InputMaybe<SortOrderEnum>;
-};
-
-export type MarkdownRemarkFrontmatterCategoriesSortInput = {
-  category?: InputMaybe<SortOrderEnum>;
+  gallery2?: InputMaybe<MarkdownRemarkFrontmatterGallery2SortInput>;
+  hideProductList?: InputMaybe<SortOrderEnum>;
 };
 
 export type MarkdownRemarkFrontmatterAccordionSortInput = {
@@ -2076,15 +2065,22 @@ export type MarkdownRemarkFrontmatterGallerySortInput = {
   title?: InputMaybe<SortOrderEnum>;
 };
 
-export type MarkdownRemarkFrontmatterGallery2SortInput = {
-  alt?: InputMaybe<SortOrderEnum>;
-  image?: InputMaybe<SortOrderEnum>;
+export type MarkdownRemarkFrontmatterMetaSortInput = {
+  description?: InputMaybe<SortOrderEnum>;
+  title?: InputMaybe<SortOrderEnum>;
+  noindex?: InputMaybe<SortOrderEnum>;
+  canonicalLink?: InputMaybe<SortOrderEnum>;
+};
+
+export type MarkdownRemarkFrontmatterLocationsSortInput = {
+  lat?: InputMaybe<SortOrderEnum>;
+  lng?: InputMaybe<SortOrderEnum>;
+  mapLink?: InputMaybe<SortOrderEnum>;
   title?: InputMaybe<SortOrderEnum>;
 };
 
-export type MarkdownRemarkFrontmatterBrandsSortInput = {
-  title?: InputMaybe<SortOrderEnum>;
-  logo?: InputMaybe<SortOrderEnum>;
+export type MarkdownRemarkFrontmatterCategoriesSortInput = {
+  category?: InputMaybe<SortOrderEnum>;
 };
 
 export type MarkdownRemarkFrontmatterTestimonialsSortInput = {
@@ -2093,10 +2089,14 @@ export type MarkdownRemarkFrontmatterTestimonialsSortInput = {
   text?: InputMaybe<SortOrderEnum>;
 };
 
-export type MarkdownRemarkFrontmatterLocationsSortInput = {
-  lat?: InputMaybe<SortOrderEnum>;
-  lng?: InputMaybe<SortOrderEnum>;
-  mapLink?: InputMaybe<SortOrderEnum>;
+export type MarkdownRemarkFrontmatterBrandsSortInput = {
+  title?: InputMaybe<SortOrderEnum>;
+  logo?: InputMaybe<SortOrderEnum>;
+};
+
+export type MarkdownRemarkFrontmatterGallery2SortInput = {
+  alt?: InputMaybe<SortOrderEnum>;
+  image?: InputMaybe<SortOrderEnum>;
   title?: InputMaybe<SortOrderEnum>;
 };
 
