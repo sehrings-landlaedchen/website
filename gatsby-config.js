@@ -92,14 +92,12 @@ module.exports = {
     // To learn more, visit: https://gatsby.dev/offline
     `gatsby-plugin-offline`,
     'gatsby-plugin-sass',
-    'gatsby-plugin-react-leaflet',
     {
       resolve: `gatsby-plugin-graphql-codegen`,
       options: {
         fileName: `./src/graphql.ts`,
       }
     },
-    'gatsby-plugin-decap-cms',
     "gatsby-plugin-netlify", // make sure to keep it last in the array
   ],
 }
