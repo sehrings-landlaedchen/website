@@ -1,5 +1,4 @@
 import React, { Component, Fragment } from 'react'
-import ReactDOM from 'react-dom'
 import Image from './Image'
 
 import './BackgroundVideo.css'
@@ -26,7 +25,7 @@ class BackgroundVideo extends Component<BackgroundVideoProps> {
 
   handelPlay() {
     this.setState({ playing: true })
-    ReactDOM.findDOMNode(this.ref.current).removeEventListener(
+    this.ref.current.removeEventListener(
       'playing',
       this.handelPlay
     )
@@ -35,7 +34,7 @@ class BackgroundVideo extends Component<BackgroundVideoProps> {
   componentDidMount() {
     this.updateDimensions()
     window.addEventListener('resize', () => this.updateDimensions())
-    ReactDOM.findDOMNode(this.ref.current).addEventListener('playing', () =>
+    this.ref.current.addEventListener('playing', () =>
       this.handelPlay()
     )
   }

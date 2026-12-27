@@ -1,6 +1,7 @@
-import React, { FC } from 'react'
+import React, { FC, useState, useEffect } from 'react'
 import { MapContainer, TileLayer, Popup, Marker, useMap } from 'react-leaflet'
 import { LatLngExpression } from 'leaflet';
+import 'leaflet/dist/leaflet.css'
 import "./LeafletMap.scss"
 import { MarkdownRemarkFrontmatterLocations } from '../graphql';
 
@@ -10,10 +11,17 @@ interface LeafletMapProps {
 }
 
 const LeafletMap: FC<LeafletMapProps> = ({locations, zoom = 15}) => {
+  // Leaflet touches window/document, so render the map only after mount.
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => { setMounted(true); }, []);
+
+  if (!mounted) {
+    return <div style={{ height: '50vh', width: '100%', zIndex: 10 }} />;
+  }
+
   const mapPosition: LatLngExpression = [parseFloat(locations[0].lat), parseFloat(locations[0].lng)];
 
-  const isServer = typeof window === 'undefined';
-  const isIOS = isServer ? false : /iPad|iPhone|iPod/.test(window.navigator.platform) || (window.navigator.platform === 'MacIntel' && window.navigator.maxTouchPoints > 1)
+  const isIOS = /iPad|iPhone|iPod/.test(window.navigator.platform) || (window.navigator.platform === 'MacIntel' && window.navigator.maxTouchPoints > 1)
 
   return (
     <MapContainer
