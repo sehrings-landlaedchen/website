@@ -1,3 +1,6 @@
+@use 'variable' as *;
+@use 'mixins' as *;
+@use 'responsive' as *;
 .section_title{
     h3{
         font-size: 60px;

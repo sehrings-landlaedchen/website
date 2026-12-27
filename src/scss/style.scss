@@ -1,51 +1,51 @@
 
-@import 'variable.scss';
-@import 'mixins.scss';
-@import 'extend';
-@import 'responsive.scss';
-@import 'theme-default.scss';
-@import 'btn';
-@import 'section_title';
-@import 'slick-nav.scss';
+@use 'variable' as *;
+@use 'mixins' as *;
+@use 'extend' as *;
+@use 'responsive' as *;
+@use 'theme-default';
+@use 'btn';
+@use 'section_title';
+@use 'slick-nav';
 
 // header
-@import 'header';
+@use 'header';
 
 // slider
-@import 'slider';
+@use 'slider';
 
 // banner
-@import 'banner';
+@use 'banner';
 
 // service
-@import 'service';
+@use 'service';
 
 // video
-@import 'video';
+@use 'video';
 
 // order
-@import 'order';
+@use 'order';
 // order
-@import 'contact';
+@use 'contact';
 
 // testmonial
-@import 'testmonial';
+@use 'testmonial';
 
 // testmonial
-@import 'footer';
+@use 'footer';
 
 // other pages
 
 // breadcam
-@import 'breadcam';
+@use 'breadcam';
 
 // gallery
-@import 'gallery';
+@use 'gallery';
 
 // about
-@import 'about';
+@use 'about';
 
-@import 'home';
+@use 'home';
 
 
 
@@ -57,20 +57,19 @@
 
 
 // accordian
-@import 'accordion';
+@use 'accordion';
 
 // elements
-@import 'elements.scss';
+@use 'elements';
 
 // blog
-@import 'blog';
+@use 'blog';
 
 
 // blog part
-@import 'blog_part';
+@use 'blog_part';
 
-// @import '~bootstrap/scss/boostrap';
-@import 'bootstrap';
-
+// Bootstrap is imported as precompiled CSS in Layout.tsx: Bootstrap 5.3.9's
+// SCSS uses global built-ins removed in Dart Sass 2.
 // hamburgers
-@import 'hamburger/hamburgers';
+@use 'hamburger/hamburgers';

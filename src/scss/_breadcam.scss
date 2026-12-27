@@ -1,3 +1,6 @@
+@use 'variable' as *;
+@use 'mixins' as *;
+@use 'responsive' as *;
 .breadcam_area{
     height: 500px;
     display: table;

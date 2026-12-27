@@ -1,3 +1,6 @@
+@use 'variable' as *;
+@use 'mixins' as *;
+@use 'responsive' as *;
 .video_bg{
     //background-image: url(../img/banner/banner-2.png);
 }

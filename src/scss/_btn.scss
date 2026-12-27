@@ -1,3 +1,6 @@
+@use 'variable' as *;
+@use 'mixins' as *;
+@use 'responsive' as *;
 .boxed_btn{
     color: #000000;
     font-size: 15px;

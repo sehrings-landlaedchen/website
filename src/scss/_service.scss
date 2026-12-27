@@ -1,3 +1,6 @@
+@use 'variable' as *;
+@use 'mixins' as *;
+@use 'responsive' as *;
 .service_area{
     padding-top: 150px;
     padding-bottom: 90px;

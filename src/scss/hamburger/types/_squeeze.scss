@@ -1,4 +1,7 @@
-@if index($hamburger-types, squeeze) {
+@use "../settings" as *;
+@use 'sass:list';
+
+@if list.index($hamburger-types, squeeze) {
   /*
    * Squeeze
    */

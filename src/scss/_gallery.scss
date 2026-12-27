@@ -1,3 +1,6 @@
+@use 'variable' as *;
+@use 'mixins' as *;
+@use 'responsive' as *;
 .gallery_area{
     padding-top: 160px;
     padding-bottom: 150px;

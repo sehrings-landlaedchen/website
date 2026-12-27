@@ -1,3 +1,6 @@
+@use 'variable' as *;
+@use 'mixins' as *;
+@use 'responsive' as *;
 .project-area{
     padding-top: 120px;
     padding-bottom: 120px;

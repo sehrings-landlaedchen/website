@@ -1,3 +1,6 @@
+@use 'variable' as *;
+@use 'mixins' as *;
+@use 'responsive' as *;
 .brand-area{
     padding-top: 65px;
     padding-bottom: 65px;

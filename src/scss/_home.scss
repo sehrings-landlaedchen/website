@@ -1,3 +1,6 @@
+@use 'variable' as *;
+@use 'mixins' as *;
+@use 'responsive' as *;
 main {
   @media #{$medium_device} {
     padding-top: 113px;

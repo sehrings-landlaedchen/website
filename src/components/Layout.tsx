@@ -8,6 +8,8 @@ import Footer from './Footer'
 import 'modern-normalize/modern-normalize.css'
 import './globalStyles.css'
 import '../scss/style.scss'
+// Bootstrap 5.3.9 SCSS is not Dart Sass 2 compatible, so use precompiled CSS.
+import 'bootstrap/dist/css/bootstrap.min.css'
 import { IndexLayoutQueryQuery, MarkdownRemarkFrontmatterMeta } from '../graphql'
 
 interface LayoutProps {

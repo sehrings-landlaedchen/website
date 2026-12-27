@@ -1,3 +1,6 @@
+@use 'variable' as *;
+@use 'mixins' as *;
+@use 'responsive' as *;
 $default: #f9f9ff;
 $primary: $theme-color2;
 $success: #4cd3e3;

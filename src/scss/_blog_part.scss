@@ -1,3 +1,6 @@
+@use 'variable' as *;
+@use 'mixins' as *;
+@use 'responsive' as *;
 /**************** blog part css start ****************/
 .blog_part{
     margin-bottom: 140px;
